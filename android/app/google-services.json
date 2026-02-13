@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "191987571873",
+    "project_id": "myapp-rohit-verma",
+    "storage_bucket": "myapp-rohit-verma.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:191987571873:android:2053ad04823e964ae6a4e0",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvQTWlrNMFNZ55p4LWbiyCf3WZw8ZXa8I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
